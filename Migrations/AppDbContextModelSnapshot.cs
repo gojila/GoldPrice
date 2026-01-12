@@ -117,6 +117,9 @@ namespace GoldPrice.Migrations
                     b.Property<DateTime?>("DeletedDate")
                         .HasColumnType("datetime");
 
+                    b.Property<string>("DisplayFormat")
+                        .HasColumnType("nvarchar(250)");
+
                     b.Property<string>("Email")
                         .HasColumnType("nvarchar(250)");
 
